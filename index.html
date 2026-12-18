@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="دليل تعليمي لاكتشاف طوكيو ومعالمها وخدمات مراكز المعلومات السياحية.">
+  <title>Tokyo Guide | الرئيسية</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html"><span class="sun"></span><span>TOKYO<br><small>GUIDE • 東京</small></span></a>
+      <nav aria-label="التنقل الرئيسي">
+        <a href="index.html" aria-current="page">الرئيسية</a>
+        <a href="about.html">عن طوكيو</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <img src="tokyo.jpg" alt="تصور فوتوغرافي لأفق طوكيو وبرج طوكيو عند الغروب">
+      <div class="hero-content container">
+        <p class="eyebrow">JAPAN • TOKYO</p>
+        <h1>طوكيو،<br>مدينة لا تنتهي.</h1>
+        <p>بين أضواء المدينة ومعابدها القديمة، اكتشف روح اليابان وخطّط لتجربتك السياحية.</p>
+        <a class="button" href="#places">استكشف المعالم</a>
+      </div>
+    </section>
+    <section class="container intro">
+      <div><p class="eyebrow red">東京へようこそ</p><h2>رحلتك تبدأ هنا</h2></div>
+      <p>دليل تعليمي يعرّف بالسياحة في طوكيو ومركز المعلومات السياحية الذي تديره حكومة طوكيو، لتتعرف على المعالم والثقافة وخيارات التنقل.</p>
+    </section>
+    <section id="places" class="container places">
+      <div class="section-head">
+        <h2>تجارب تستحق الاكتشاف</h2>
+        <div class="filters" aria-label="تصفية التجارب">
+          <button class="filter active" data-filter="all" aria-pressed="true">الكل</button>
+          <button class="filter" data-filter="city" aria-pressed="false">المدينة</button>
+          <button class="filter" data-filter="culture" aria-pressed="false">الثقافة</button>
+          <button class="filter" data-filter="food" aria-pressed="false">الطعام</button>
+        </div>
+      </div>
+      <div class="cards">
+        <article class="place" data-category="city">
+          <img src="shibuya.jpg" alt="تصور لمفترق شيبويا المزدحم في طوكيو">
+          <div class="card-body"><p class="eyebrow red">SHIBUYA</p><h3>تقاطع شيبويا</h3><p>من أشهر معالم المدينة الحديثة، وسط أحياء التسوق والترفيه.</p><a href="contact.html?topic=shibuya">استفسر عن شيبويا</a></div>
+        </article>
+        <article class="place" data-category="culture">
+          <img src="sensoji.jpg" alt="تصور لمعبد سينسوجي التقليدي في أساكوسا">
+          <div class="card-body"><p class="eyebrow red">ASAKUSA</p><h3>معبد سينسوجي</h3><p>معبد تاريخي في أساكوسا تحيط به المتاجر والأسواق التقليدية.</p><a href="contact.html?topic=sensoji">استفسر عن أساكوسا</a></div>
+        </article>
+        <article class="place" data-category="food">
+          <img src="ramen.jpg" alt="طبق رامن ياباني مع النودلز والمكونات">
+          <div class="card-body"><p class="eyebrow red">LOCAL FOOD</p><h3>المذاق الياباني</h3><p>جرّب الرامن والسوشي، واكتشف تنوع المطاعم في أحياء طوكيو.</p><a href="contact.html?topic=food">استفسر عن المطاعم</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="banner">
+      <div class="container banner-inner"><div><h2>تحتاج مساعدة في رحلتك؟</h2><p>تعرّف على خدمات مركز المعلومات السياحية في طوكيو.</p></div><a class="button light" href="about.html">عن المركز</a></div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><span>TOKYO GUIDE | مشروع تعليمي غير رسمي</span><span>الصور تصورات مولّدة لأغراض تعليمية · <a href="https://www.gotokyo.org/en/">GO TOKYO</a></span></div></footer>
+</body>
+</html>
